@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: tdb-vazhipadu-backend
+
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/tdb_vazhipadu}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgre1234}
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  flyway:
+    enabled: true
